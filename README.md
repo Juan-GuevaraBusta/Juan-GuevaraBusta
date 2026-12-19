@@ -41,21 +41,21 @@
 | [Fitness App](https://github.com/Juan-GuevaraBusta/fitness-app) | NestJS backend for a personal fitness assistant — goals, custom routines, set logging, and workout history in one API. | NestJS, TypeScript, TypeORM, SQLite |
 
 <!-- DAILY-UPDATE:START -->
-### Daily Dose of Code 🌖
+### Daily Dose of Code 🌗
 
 <div align="center">
 
-> *"Java is to JavaScript what car is to carpet."*
-> — **Chris Heilmann**
+> *"Knowledge is power."*
+> — **Francis Bacon**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.3% of 2026 |
-| **Today's Tip** | Master `grep`, `awk`, and `sed` - they'll save you hours. |
-| **Language to Explore** | ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) |
-| **Last Updated** | December 18, 2026 11:43 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.6% of 2026 |
+| **Today's Tip** | Write meaningful commit messages. Your future self is a stranger. |
+| **Language to Explore** | ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) |
+| **Last Updated** | December 19, 2026 11:11 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
